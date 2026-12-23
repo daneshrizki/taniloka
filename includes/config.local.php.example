@@ -1,0 +1,17 @@
+<?php
+// Salin menjadi config.local.php bila koneksi MySQL Anda berbeda dari bawaan Laragon
+// (install.php membuat berkas ini otomatis). Hanya 'name', 'user', dan 'pass' yang wajib diubah di hosting.
+return array(
+    'driver' => 'mysql',
+    'host'   => '127.0.0.1',     // hosting biasanya 'localhost'
+    'port'   => 3306,
+    'name'   => 'taniloka',      // hosting: biasanya berawalan nama akun, mis. 'akun_taniloka'
+    'user'   => 'root',          // hosting: pengguna database dari panel (bukan 'root')
+    'pass'   => '',
+
+    // Opsional:
+    // 'timezone' => 'Asia/Jakarta',            // bawaan Asia/Makassar (WITA)
+    // 'https' => 'proxy',                       // 'auto' (bawaan) | 'proxy' (di balik Cloudflare/proxy) | 'on'
+    // 'allow_cashier_registration' => false,    // tutup pendaftaran kasir
+    // 'debug' => false,                         // true hanya untuk mencari galat; jangan dibiarkan menyala di hosting
+);

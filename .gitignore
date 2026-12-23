@@ -1,0 +1,9 @@
+# Konfigurasi dan data lokal tidak diunggah
+includes/config.local.php
+storage/installed.lock
+storage/allow_install
+storage/sessions/*
+storage/logs/*
+storage/*.sqlite
+!storage/sessions/.gitkeep
+!storage/logs/.gitkeep
