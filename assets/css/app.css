@@ -185,6 +185,7 @@ h2 { font-size: 1.15rem; font-weight: 700; }
 .tl-cart-total { display: flex; justify-content: space-between; font-weight: 800; font-size: 1.15rem; padding: .85rem 0 .6rem; }
 .tl-pay-quick { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0 .8rem; }
 .tl-pay-quick button { flex: 1 1 auto; }
+.tl-pay-quick [data-quick="pas"] { flex: 1 0 100%; padding-top: .5rem; padding-bottom: .5rem; font-weight: 600; }
 .tl-change { display: flex; justify-content: space-between; font-weight: 700; padding: .5rem 0; }
 .tl-change .ok { color: var(--tl-green); }
 .tl-change .bad { color: var(--tl-red); }

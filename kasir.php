@@ -51,9 +51,6 @@ require __DIR__ . '/partials/header.php';
             <input class="form-control" id="paid" inputmode="numeric" autocomplete="off">
             <div class="tl-pay-quick" id="quick">
                 <button type="button" class="btn btn-sm btn-tl-outline" data-quick="pas">Uang pas</button>
-                <button type="button" class="btn btn-sm btn-tl-outline" data-quick="50000">50.000</button>
-                <button type="button" class="btn btn-sm btn-tl-outline" data-quick="100000">100.000</button>
-                <button type="button" class="btn btn-sm btn-tl-outline" data-quick="200000">200.000</button>
             </div>
             <div class="tl-change"><span>Kembalian</span><span id="change">Rp 0</span></div>
             <div class="tl-pay-err" id="pay-err" role="alert"></div>
